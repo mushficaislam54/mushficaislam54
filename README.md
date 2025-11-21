@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Mushfica Islam 👋
 
-<!--
-**mushficaislam54/mushficaislam54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Civil and Environmental Engineer** | **GIS & ML Enthusiast**  
+Currently focused on: Flood mapping, AHP models, data-driven research
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills  
+- **Programming:** Python, R  
+- **GIS:** QGIS, ArcGIS  
+- **Software:** HEC-RAS, EPANET, WATERNAM, AUTOCAD, MATLAB 
+- **Methodology:** AHP, Hydrological Modeling.
+
+---
+
+## 📫 Contact Me   
+- **Email:** (mushficaislam@gmailcom)  
+
+---
+
+## 🎯 Goals  
+- Build a machine learning model for real-time flood prediction  
+- Contribute to open-source GIS tools  
+- Publish a research paper on water resources 
